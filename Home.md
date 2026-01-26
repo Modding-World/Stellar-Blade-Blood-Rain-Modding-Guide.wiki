@@ -16,7 +16,7 @@ This guide will be continually updating after game releases.
 -_Modding World Community_
 
 # •✦•Credits•✦•
-🥇Gratefully thanks to our hardworking and helpful Stellar Blade Modding Wiki Team members :🥇 
+🥇Gratefully thanks to our hardworking and helpful Modding World Team members :🥇 
 | Contributor Name         | Introduction |
 |-------------------|------------------------|
 | • -_[Heartbee (Heuwu 말차빙수) ](https://github.com/StellarBladeModding)_ | One experienced REE Modder and 3D Artist who wrote overall documents and guides for most sections and designer of headlines. | 
