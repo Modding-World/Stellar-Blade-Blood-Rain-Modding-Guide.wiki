@@ -5,7 +5,7 @@
 
 Welcome to the Resident-Evil-Requiem-Modding-Guide wiki!
 
-This is Modding World Modding Team. 
+This is M.O.W Modding Team. 
 
 We are continually working on building wiki page which would include most modding related information and guide you would need to have for modding Resident Evil Requem. The goal of this guide is to make sure everyone will be able to find what they looking for with modding this game. We are welcoming every experienced REE modders to contribute their knowledge on wiki and be credited. 
 
