@@ -12,7 +12,7 @@
   - [Converting to DDS](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#converting-to-tga)
   - [Tex File convertation](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#importing-to-ue)
 
-• [Models](Models)
+• [Models](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Models)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#overview)
   - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
   - [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender)
