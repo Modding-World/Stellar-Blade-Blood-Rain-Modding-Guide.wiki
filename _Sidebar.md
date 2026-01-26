@@ -33,7 +33,7 @@
   - [Overview](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#overview)
   - [Main Character Grace](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-main-character-grace)
   - [Main Character Leon](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-main-character-leon)
-  - [Other NPCs](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-other-npcs)
+  - [Other NPCs](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-other-npcs)
   - [Enemies](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-enemies)
   - [Weapons](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-weapons)
   - [In Game Items](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-in-game-items)
