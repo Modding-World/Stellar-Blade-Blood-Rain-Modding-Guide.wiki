@@ -18,7 +18,7 @@
   - [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender)
   - [Custom Model Import Guide](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide)
 
-• [Materials](Materials)
+• [Materials](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Materials)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#overview)
   - [Previewing and exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#previewing-and-exporting)
   - [Material Editing](Dynamic-Material)
