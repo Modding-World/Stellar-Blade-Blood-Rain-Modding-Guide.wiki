@@ -30,15 +30,13 @@
 
 
 • [ID's Library](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library)
-  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#overview)
-  - [Main Character Eve](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-main-character-eve)
-  - [NPC Lilly](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-npc-lilly)
-  - [NPC Adam](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-npc-adam)
-  - [NPC Drone](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-npc-drone)
+  - [Overview](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#overview)
+  - [Main Character Grace](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-main-character-grace)
+  - [Main Character Leon](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-main-character-leon)
   - [Other NPCs](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-other-npcs)
-  - [Monsters](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-monsters)
-  - [Weapons](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-weapons)
-  - [In Game Items](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-in-game-items)
+  - [Enemies](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-enemies)
+  - [Weapons](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-weapons)
+  - [In Game Items](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-in-game-items)
 
 • [Audio](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Audio)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#overview)
