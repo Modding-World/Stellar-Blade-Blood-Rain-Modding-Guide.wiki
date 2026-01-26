@@ -29,7 +29,7 @@
   - [Collision Editing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#chaos-cloth-system)
 
 
-• [ID's Library](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library)
+• [ID's Library](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#overview)
   - [Main Character Eve](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-main-character-eve)
   - [NPC Lilly](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-npc-lilly)
