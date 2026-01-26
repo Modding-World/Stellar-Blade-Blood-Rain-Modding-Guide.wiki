@@ -12,7 +12,7 @@
 | Tool Name         | Description |
 |-------------------|------------------------|
 | • [Blender 4.0+](https://www.blender.org/download/)  | Free and open-source 3D creation software used for modeling, sculpting, animation, rendering, compositing, and video editing. It’s popular among artists, designers, and developers for making 3D art, films, games, and visual effects—all in one powerful tool. |
-| • [RE Mesh Editor](https://github.com/NSACloud/RE-Mesh-Editor) |  Mesh/model import and export plugin. |
+| • [RE Mesh Editor](https://github.com/NSACloud/RE-Mesh-Editor)  |  Mesh/model import and export plugin. |
 
 
 ## Texture Editing and Converting:
