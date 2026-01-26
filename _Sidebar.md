@@ -9,30 +9,24 @@
 
 • [Textures](Textures)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#overview)
-  - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#previewing-and-exporting)
-  - [Converting to TGA](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#converting-to-tga)
-  - [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#importing-to-ue)
+  - [Converting to DDS](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#converting-to-tga)
+  - [Tex File convertation](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#importing-to-ue)
 
 • [Models](Models)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#overview)
   - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
   - [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender)
-  - [Importing to UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-ue)
   - [Custom Model Import Guide](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide)
 
 • [Materials](Materials)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#overview)
   - [Previewing and exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#previewing-and-exporting)
-  - [Workflow in UE](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#workflow-in-ue)
-  - [Dynamic Material](Dynamic-Material)
-  - [Creating A Material Instance](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-A-Material-Instance)
+  - [Material Editing](Dynamic-Material)
 
 • [Physic](Physic)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
-  - [Cloth Simulation](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#cloth-simulation)
-  - [Chaos Cloth System](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#chaos-cloth-system)
-  - [AnimDynamics](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#animdynamics)
-  - [Spring Controller](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#spring-controller-for-jiggle-bone-physic--wrote-by-misberave)
+  - [Chain Physic Editing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#chaos-cloth-system)
+
 
 
 • [ID's Library](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library)
