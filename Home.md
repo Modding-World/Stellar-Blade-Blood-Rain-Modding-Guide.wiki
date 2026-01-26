@@ -1,6 +1,6 @@
 # •✦•Introduction•✦•
 
-<img width="1344" height="768" alt="12" src="https://github.com/user-attachments/assets/4053e0eb-47fb-425e-ae85-5b6f3a6c6c41" />
+![Stellar-Blade-Playstation-55_1445x2](https://github.com/user-attachments/assets/4053e0eb-47fb-425e-ae85-5b6f3a6c6c41)
 
 
 Welcome to the Resident-Evil-Requiem-Modding-Guide wiki!
