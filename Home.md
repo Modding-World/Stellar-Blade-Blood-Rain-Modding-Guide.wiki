@@ -1,6 +1,6 @@
 # •✦•Introduction•✦•
 
-![Stellar-Blade-Playstation-55_1445x2](https://github.com/user-attachments/assets/4053e0eb-47fb-425e-ae85-5b6f3a6c6c41)
+![Stellar-Blade-Playstation-55_1445x2]https://github.com/user-attachments/assets/3a6f2565-0b04-40c7-905a-e819de9b7242)
 
 
 Welcome to the Resident-Evil-Requiem-Modding-Guide wiki!
