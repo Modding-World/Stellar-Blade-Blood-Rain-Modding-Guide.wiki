@@ -7,7 +7,7 @@
 
 
 
-• [Textures](Textures)
+• [Textures](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Textures)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#overview)
   - [Converting to DDS](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#converting-to-tga)
   - [Tex File convertation](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#importing-to-ue)
