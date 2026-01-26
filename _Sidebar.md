@@ -8,25 +8,25 @@
 
 
 • [Textures](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Textures)
-  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#overview)
-  - [Converting to DDS](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#converting-to-tga)
-  - [Tex File convertation](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Textures#importing-to-ue)
+  - [Overview](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Textures#overview)
+  - [Converting to DDS](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Textures#converting-to-dds)
+  - [Tex File convertation](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Textures#tex-file-converation)
 
 • [Models](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Models)
-  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#overview)
-  - [Previewing and Exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#previewing-and-exporting)
-  - [Importing to Blender](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Models#importing-to-blender)
-  - [Custom Model Import Guide](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Custom-Model-Import-Guide)
+  - [Overview](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Models#overview)
+  - [Previewing and Exporting](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Models#previewing-and-exporting)
+  - [Importing to Blender](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Models#importing-to-blender)
+  - [Custom Model Import Guide](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Models#cusotm-model-import-guide)
 
 • [Materials](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Materials)
-  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#overview)
-  - [Previewing and exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#previewing-and-exporting)
-  - [Material Editing](Dynamic-Material)
+  - [Overview](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Materials#overview)
+  - [Previewing and exporting](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Materials#previewing-and-exporting)
+  - [Material Editing](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Materials#material-editing)
 
 • [Physic](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Physic)
-  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
-  - [Chain Physic Editing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#chaos-cloth-system)
-  - [Collision Editing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#chaos-cloth-system)
+  - [Overview](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Physic#overview)
+  - [Chain Physic Editing](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Physic#chain-physic-editing)
+  - [Collision Editing](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Physic#collision-editing)
 
 
 • [ID's Library](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library)
@@ -39,5 +39,5 @@
   - [In Game Items](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/ID's-Library#-in-game-items)
 
 • [Audio](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Audio)
-  - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#overview)
-  - [Workflow](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#workflow)
+  - [Overview](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Audio#overview)
+  - [Workflow](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Audio#workflow)
