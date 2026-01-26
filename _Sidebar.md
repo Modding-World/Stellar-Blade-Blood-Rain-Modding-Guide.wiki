@@ -23,7 +23,7 @@
   - [Previewing and exporting](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Materials#previewing-and-exporting)
   - [Material Editing](Dynamic-Material)
 
-• [Physic](Physic)
+• [Physic](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Physic)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#overview)
   - [Chain Physic Editing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#chaos-cloth-system)
   - [Collision Editing](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Physic#chaos-cloth-system)
