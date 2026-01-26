@@ -1,5 +1,5 @@
 > [!IMPORTANT]
-> Recommended Tools and Plugins for Stellar Blade modding.
+> Recommended Tools and Plugins for Resident Evil Requiem modding.
 
 
 ## Game File Extraction :
