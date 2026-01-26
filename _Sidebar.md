@@ -40,6 +40,6 @@
   - [Weapons](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-weapons)
   - [In Game Items](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/ID's-Library#-in-game-items)
 
-• [Audio](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio)
+• [Audio](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Audio)
   - [Overview](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#overview)
   - [Workflow](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Audio#workflow)
