@@ -1,7 +1,7 @@
 • [Home](Home)
   - [Tools](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Tools)
   - [Extracting Game Files](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Extracting-game-files)
-  - [Creating Mod Files](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki/Creating-Uproject)
+  - [Creating Mod Files](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Creating-Mod-Files)
   - [Packaging Mods](Packaging-Mods)
   - [Installing Mods](Installing-Mods)
 
