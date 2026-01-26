@@ -27,8 +27,8 @@
 ## Variant RE Asset Editing:
 | Tool Name         | Description |
 |-------------------|------------------------|
-| • [REazy Editor](https://github.com/seifhassine/REasy) |  RSZ (PFB, SCN, USER), MSG, UVAR, MOTBANK, CFIL files editor (GUI).
-
+| • [REazy Editor](https://github.com/seifhassine/REasy) |  RSZ (PFB, SCN, USER), MSG, UVAR, MOTBANK, CFIL files editor (GUI). |
+| • [RE Chain Editor](https://github.com/NSACloud/RE-Chain-Editor) |  This Blender addon allows for import and export of chain files. New files can be created fully within Blender, no hex editing required. |
 
 
 ## Audio Modding related:
