@@ -3,7 +3,7 @@
   - [Extracting Game Files](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Extracting-game-files)
   - [Creating Mod Files](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Creating-Mod-Files)
   - [Packaging Mods](Packaging-Mods)
-  - [Installing Mods](Installing-Mods)
+  - [Installing Mods](https://github.com/Modding-World/Resident-Evil-Requiem-Modding-Guide/wiki/Installing-Mods)
 
 
 
