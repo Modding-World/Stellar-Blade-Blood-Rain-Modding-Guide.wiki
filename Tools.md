@@ -22,7 +22,7 @@
 | • [Photoshop Intel Texture Works Plugin](https://github.com/GameTechDev/Intel-Texture-Works-Plugin) | Plugin for DDS format support. |
 
 
-## Variant RE Asset Editing:
+## Variant UE Asset Editing:
 | Tool Name         | Description |
 |-------------------|------------------------|
 | • -](-) |  - |
