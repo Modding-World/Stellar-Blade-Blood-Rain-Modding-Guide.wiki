@@ -1,5 +1,6 @@
 # •✦•Introduction•✦•
 
+<img width="1668" height="943" alt="ebb4e0f8-c2c2-46aa-8864-888fa5082cfd" src="https://github.com/user-attachments/assets/c82897bc-cd17-410d-8735-e5319132d641" />
 
 
 
