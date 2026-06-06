@@ -14,7 +14,7 @@ If you have passion and would like to support this project with us, you can cont
 
 This guide will be continually updating after game releases. 
 
-If you are looking for Legacy Stellar Blade modding guides please nagivate to [this page](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki) 
+If you are looking for Legacy Stellar Blade modding guides please navigate [here](https://github.com/Stellar-Blade-Modding-Team/Stellar-Blade-Modding-Guide/wiki).
 
 -_Modding World & Stellar Blade Modding Community_
 
