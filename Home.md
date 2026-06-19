@@ -22,4 +22,4 @@ If you are looking for Legacy Stellar Blade modding guides please navigate [here
 🥇Gratefully thanks to our hardworking and helpful Modding World Team members :🥇 
 | Contributor Name         | Introduction |
 |-------------------|------------------------|
-| • -_[Heartbee (Heuwu 말차빙수) ](https://github.com/StellarBladeModding)_ | One experienced REE Modder and 3D Artist who wrote overall documents and guides for most sections and designer of headlines. | 
+| • -_[Heartbee (Heuwu 말차빙수) ](https://github.com/StellarBladeModding)_ | One experienced REE & UE Modder and 3D Artist who wrote overall documents and guides for most sections and designer of headlines. | 
