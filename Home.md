@@ -4,7 +4,7 @@
 
 
 
-Welcome to the Stellar-Blade-Bloo-Rain-Modding-Guide wiki!
+Welcome to the Stellar-Blade-Blood-Rain-Modding-Guide wiki!
 
 This is M.O.W & Stellar Blade Modding Team. 
 
